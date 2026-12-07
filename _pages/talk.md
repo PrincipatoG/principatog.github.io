@@ -9,6 +9,18 @@ permalink: /talks/
 <ul class="talk-list">
   <li>
     <div class="talk-line">
+      <span><em>Prévision probabiliste par inférence conforme :
+application à la recharge des véhicules électriques</em> — December 1st, 2026</span>
+      <span class="talk-slide"><a href="{{ root }}assets/talks/Soutenance.pdf">Slides</a></span>
+    </div>
+    <div class="talk-location">
+      <a href='https://www.imo.universite-paris-saclay.fr/fr/events/8141' target='_blank'>PhD defense</a>, Orsay, France
+    </div>
+  </li>
+
+<ul class="talk-list">
+  <li>
+    <div class="talk-line">
       <span><em>Adaptive Conformal Inference through the Lens of Blackwell Approachability</em> — August 28th, 2026</span>
       <span class="talk-slide"><a href="{{ root }}assets/talks/MAS.pdf">Slides</a></span>
     </div>
@@ -16,6 +28,7 @@ permalink: /talks/
       <a href='https://mas2026.sciencesconf.org/' target='_blank'>Journées MAS 2026</a>, Lyon, France
     </div>
   </li>
+
   <li>
     <div class="talk-line">
       <span><em>Adaptive Conformal Inference through the Lens of Blackwell Approachability</em> — March 24th, 2026</span>
